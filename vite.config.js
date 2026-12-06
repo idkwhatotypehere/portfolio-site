@@ -14,6 +14,9 @@ const pages = [
 ].map((p) => resolve(`${p}.html`));
 
 export default defineConfig({
+  base: "./",
+  server: { host: true },
+  preview: { host: true },
   build: {
     rollupOptions: {
       input: pages,

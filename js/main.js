@@ -1,5 +1,6 @@
 // Entry point: load language, build shared layout, boot sequence, terminal.
 
+import "../css/style.css";
 import { currentLang, loadLang, applyI18n, applyDocMeta, lookup } from "./i18n.js";
 import { buildHeader, buildFooter } from "./layout.js";
 import { runBoot, bootLines } from "./boot.js";
