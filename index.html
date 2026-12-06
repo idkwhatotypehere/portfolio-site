@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070b07">
+  <title>Valeriya Demchenko — personal page</title>
+  <meta name="description" content="Personal page of Valeriya Demchenko, student of Software and Computer Systems at KBTU, Almaty.">
+  <link rel="icon" href="assets/pencil.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Skip to content</a>
+
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <p class="titlebar" data-i18n="manpage.titleBar">VALERIYA(1)</p>
+
+    <section class="man-section" aria-labelledby="sec-name">
+      <p class="sec-title" id="sec-name" data-i18n="sections.name">NAME</p>
+      <h1 data-i18n="home.h1">Valeriya Demchenko</h1>
+      <p class="role" data-i18n="home.role">Student of Software and Computer Systems, KBTU</p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-synopsis">
+      <h2 class="sec-title" id="sec-synopsis" data-i18n="sections.synopsis">SYNOPSIS</h2>
+      <p class="code-like" data-i18n="home.synopsis"></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-description">
+      <h2 class="sec-title" id="sec-description" data-i18n="sections.description">DESCRIPTION</h2>
+      <p data-i18n="home.description"></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-education">
+      <h2 class="sec-title" id="sec-education" data-i18n="sections.education">EDUCATION</h2>
+      <p><strong data-i18n="education.university.name"></strong><br>
+         <span data-i18n="education.university.body"></span></p>
+      <p><strong data-i18n="education.school.name"></strong><br>
+         <span data-i18n="education.school.body"></span></p>
+      <p class="more-link"><a href="education.html" data-i18n="nav.education">Education</a></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-interests">
+      <h2 class="sec-title" id="sec-interests" data-i18n="sections.interests">INTERESTS</h2>
+      <p class="pre-line" data-i18n="activities.interestsList"></p>
+      <p class="more-link"><a href="activities.html" data-i18n="nav.activities">Activities</a></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-activities">
+      <h2 class="sec-title" id="sec-activities" data-i18n="sections.activities">ACTIVITIES</h2>
+      <p><strong data-i18n="activities.shadeTitle"></strong><br>
+         <span data-i18n="activities.shadeBody"></span></p>
+      <p><strong data-i18n="activities.mentorTitle"></strong><br>
+         <span data-i18n="activities.mentorBody"></span></p>
+      <p class="more-link"><a href="activities.html" data-i18n="nav.activities">Activities</a></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-projects">
+      <h2 class="sec-title" id="sec-projects" data-i18n="sections.projects">PROJECTS</h2>
+      <p class="pre-line" data-i18n="projects.projectsBody"></p>
+      <p class="more-link"><a href="projects.html" data-i18n="nav.projects">Projects</a></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-plans">
+      <h2 class="sec-title" id="sec-plans" data-i18n="sections.plans">PLANS</h2>
+      <p data-i18n="plans.body"></p>
+      <p class="more-link"><a href="plans.html" data-i18n="nav.plans">Plans</a></p>
+    </section>
+
+    <section class="man-section" aria-labelledby="sec-contact">
+      <h2 class="sec-title" id="sec-contact" data-i18n="sections.contact">CONTACT</h2>
+      <p><span data-i18n="contact.emailLabel"></span>: <span data-i18n="contact.emailValue"></span></p>
+      <p><span data-i18n="contact.githubLabel"></span>: <span data-i18n="contact.githubValue"></span></p>
+      <p class="more-link"><a href="contact.html" data-i18n="nav.contact">Contact</a></p>
+    </section>
+
+    <section class="man-section terminal-section" id="terminal" aria-labelledby="sec-terminal">
+      <h2 class="sec-title" id="sec-terminal" data-i18n="sections.terminal">TERMINAL</h2>
+      <div class="terminal">
+        <div class="term-output" id="term-output" role="log" aria-live="polite"></div>
+        <form class="term-form" autocomplete="off">
+          <label class="term-label" for="term-input" data-i18n="a11y.terminalInputLabel">Terminal input</label>
+          <div class="term-row">
+            <span class="term-prompt" aria-hidden="true">valeriya@kbtu:~$</span>
+            <input id="term-input" name="command" type="text" autocomplete="off" autocapitalize="none" spellcheck="false">
+            <button type="submit" class="term-run" data-i18n="terminal.run">Run</button>
+          </div>
+        </form>
+        <p class="term-hint" data-i18n="terminal.hint"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <noscript>
+    <p class="noscript-note">This site needs JavaScript for the interface, menu and language switcher.</p>
+  </noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+classDiagram
+    class App {
+        +init()
+    }
+    class Terminal {
+        -history[]
+        +run(cmd)
+        +autocomplete(text)
+        +print(text)
+    }
+    class Layout {
+        +renderHeader()
+        +renderFooter()
+        +renderNav()
+    }
+    class I18n {
+        -dict
+        -lang
+        +load(lang)
+        +t(key)
+        +apply()
+        +setLanguage(lang)
+    }
+    class BootSequence {
+        +play()
+        +skip()
+    }
+    class Storage {
+        +get(key)
+        +set(key, value)
+    }
+
+    App --> Terminal
+    App --> Layout
+    App --> I18n
+    App --> BootSequence
+    Terminal --> I18n
+    Layout --> I18n
+    I18n --> Storage
+    BootSequence --> Storage

@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor Visitor
+    participant Switcher as Language Switcher
+    participant I18n as i18n.js
+    participant Storage as localStorage
+    participant Dictionary as /i18n/kk.json
+    participant DOM
+
+    Visitor->>Switcher: Click "KK"
+    Switcher->>I18n: setLanguage("kk")
+    I18n->>Dictionary: fetch kk.json
+    Dictionary-->>I18n: dictionary
+    I18n->>DOM: replace [data-i18n] text, alt, title, meta
+    I18n->>DOM: set html lang="kk"
+    I18n->>Storage: save lang="kk" (try/catch)
+    DOM-->>Visitor: Page shown in Kazakh, same page
+    Note over I18n,Dictionary: If fetch fails, fall back to en.json

@@ -1,0 +1,144 @@
+{
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "backHome": "Back to home page",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipBoot": "Skip intro",
+    "terminalInputLabel": "Terminal command input",
+    "langSwitcherLabel": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "manpage": {
+    "titleBar": "VALERIYA(1)"
+  },
+  "meta": {
+    "home": {
+      "title": "Valeriya Demchenko — personal page",
+      "description": "Personal page of Valeriya Demchenko, student of Software and Computer Systems at KBTU, Almaty."
+    },
+    "education": {
+      "title": "Education — Valeriya Demchenko",
+      "description": "Education of Valeriya Demchenko: KBTU, Almaty, Software and Computer Systems."
+    },
+    "activities": {
+      "title": "Activities — Valeriya Demchenko",
+      "description": "Interests, extracurricular activities and achievements of Valeriya Demchenko."
+    },
+    "projects": {
+      "title": "Projects — Valeriya Demchenko",
+      "description": "Completed subjects and projects of Valeriya Demchenko."
+    },
+    "plans": {
+      "title": "Plans — Valeriya Demchenko",
+      "description": "Future plans of Valeriya Demchenko."
+    },
+    "contact": {
+      "title": "Contact — Valeriya Demchenko",
+      "description": "How to contact Valeriya Demchenko, and the privacy statement of this site."
+    }
+  },
+  "sections": {
+    "name": "NAME",
+    "synopsis": "SYNOPSIS",
+    "description": "DESCRIPTION",
+    "education": "EDUCATION",
+    "interests": "INTERESTS",
+    "activities": "ACTIVITIES",
+    "achievements": "ACHIEVEMENTS",
+    "subjects": "SUBJECTS",
+    "projects": "PROJECTS",
+    "plans": "PLANS",
+    "contact": "CONTACT",
+    "terminal": "TERMINAL",
+    "privacy": "PRIVACY"
+  },
+  "home": {
+    "h1": "Valeriya Demchenko",
+    "role": "Student of Software and Computer Systems, KBTU, Almaty",
+    "synopsis": "valeriya — a student who writes code by day and draws by night [CHECK]",
+    "description": "I am Valeriya, 20 years old. I study Software and Computer Systems at KBTU in Almaty. I like it when a program works and when a drawing looks right — both take patience and many small corrections."
+  },
+  "education": {
+    "h1": "Education",
+    "university": {
+      "name": "KBTU — Kazakh-British Technical University",
+      "body": "Student of Software and Computer Systems. Almaty, Kazakhstan."
+    },
+    "school": {
+      "name": "Gymnasium, Ust-Kamenogorsk",
+      "body": "Finished school at a gymnasium in Ust-Kamenogorsk."
+    }
+  },
+  "activities": {
+    "h1": "Activities",
+    "interestsIntro": "Things I keep coming back to:",
+    "interestsList": "Drawing, writing, programming, reading, languages.",
+    "interestDrawing": "Drawing",
+    "interestWriting": "Writing",
+    "interestProgramming": "Programming",
+    "interestReading": "Reading",
+    "interestLanguages": "Languages",
+    "shadeTitle": "Shade — KBTU drawing club",
+    "shadeBody": "Member of the KBTU drawing club \"Shade\".",
+    "mentorTitle": "KBTU mentorship program",
+    "mentorBody": "Advisor in the KBTU mentorship program.",
+    "achievementsBody": "[TODO]"
+  },
+  "projects": {
+    "h1": "Projects",
+    "subjectsBody": "[TODO]",
+    "projectsBody": "[TODO]"
+  },
+  "plans": {
+    "h1": "Plans",
+    "body": "[TODO]"
+  },
+  "contact": {
+    "h1": "Contact",
+    "intro": "The easiest way to reach me is by email.",
+    "emailLabel": "Email",
+    "emailValue": "[TODO]",
+    "githubLabel": "GitHub",
+    "githubValue": "[TODO]",
+    "noForm": "This page has no form and sends nothing anywhere: write to me yourself using the email address above.",
+    "privacyBodyTitle": "Privacy statement"
+  },
+  "privacy": {
+    "body": "What is published here: only the text you can read on these pages — nothing about my private life, no phone number, no address, no exact birth date, no grades or documents.\nCookies and trackers: this site uses none. There are no analytics, no advertising, no requests to other servers.\nWhat is stored on your device: only your language choice (kk, ru or en), kept in your browser's local storage. Clearing your browser data removes it.\nContact: if you write to me by email, your message stays between us."
+  },
+  "boot": {
+    "line1": "KBTU TERMINAL MODEL 05 ... OK",
+    "line2": "memory check 640K ... OK",
+    "line3": "loading profile valeriya ... ok",
+    "line4": "sharpening pencil ... ok",
+    "line5": "profile ready."
+  },
+  "terminal": {
+    "run": "Run",
+    "hint": "Type \"help\" and press Enter. Everything here is also reachable through the usual links.",
+    "helpOutput": "Available commands: help, about, education, interests, activities, projects, plans, contact, lang kk|ru|en, clear.",
+    "unknownCommand": "Unknown command. Type \"help\" to see what I understand.",
+    "aboutOutput": "Valeriya Demchenko, 20, student of Software and Computer Systems at KBTU, Almaty.",
+    "educationOutput": "KBTU, Almaty — Software and Computer Systems. School: gymnasium, Ust-Kamenogorsk.",
+    "interestsOutput": "Drawing, writing, programming, reading, languages.",
+    "activitiesOutput": "Drawing club \"Shade\" (member); KBTU mentorship program (advisor).",
+    "projectsOutput": "[TODO]",
+    "plansOutput": "[TODO]",
+    "contactOutput": "Email: [TODO] — GitHub: [TODO]",
+    "langUsage": "Usage: lang kk | lang ru | lang en",
+    "langChanged": "Language changed.",
+    "cleared": ""
+  },
+  "footer": {
+    "privacyLink": "Privacy statement",
+    "note": "No cookies, no trackers. Only your language choice is stored, in your browser."
+  }
+}

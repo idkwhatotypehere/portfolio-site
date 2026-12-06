@@ -1,0 +1,17 @@
+flowchart TB
+    HOME["Home / About<br/>index.html"]
+    EDUCATION["Education<br/>education.html"]
+    ACTIVITIES["Activities and Interests<br/>activities.html"]
+    PROJECTS["Subjects and Projects<br/>projects.html"]
+    PLANS["Plans<br/>plans.html"]
+    CONTACT["Contact and Privacy<br/>contact.html"]
+    LANGUAGE{{"Language switch<br/>KK / RU / EN"}}
+    NOT_FOUND["404.html"]
+
+    HOME --> EDUCATION
+    HOME --> ACTIVITIES
+    HOME --> PROJECTS
+    HOME --> PLANS
+    HOME --> CONTACT
+    HOME -. "any page" .-> LANGUAGE
+    HOME -. "invalid URL" .-> NOT_FOUND

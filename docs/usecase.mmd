@@ -1,0 +1,19 @@
+flowchart LR
+    VISITOR((Visitor))
+    READ["Read about Valeriya"]
+    TERMINAL["Use terminal commands"]
+    BROWSE["Browse education and projects"]
+    EMAIL["Contact via email link"]
+    LANGUAGE["Switch language KK/RU/EN"]
+    EDIT["Edit JSON content"]
+    UPLOAD["Upload release to InfinityFree"]
+    OWNER((Owner Valeriya))
+
+    VISITOR --> READ
+    VISITOR --> TERMINAL
+    VISITOR --> BROWSE
+    VISITOR --> EMAIL
+    READ -. "includes" .-> LANGUAGE
+    TERMINAL -. "includes" .-> LANGUAGE
+    OWNER --> EDIT
+    OWNER --> UPLOAD
