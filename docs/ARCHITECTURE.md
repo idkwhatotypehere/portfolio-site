@@ -26,7 +26,7 @@ There are six primary pages and one error page:
   achievements.
 - `projects.html` — completed subjects and projects.
 - `plans.html` — future plans.
-- `contact.html` — contact placeholders and the privacy statement.
+- `contact.html` — email and GitHub contact links plus the privacy statement.
 - `404.html` — a self-contained trilingual not-found page.
 
 Each primary page uses semantic `header`, `nav`, `main`, `section` and `footer`

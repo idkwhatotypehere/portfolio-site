@@ -95,19 +95,21 @@
   "projects": {
     "h1": "Проекты",
     "subjectsBody": "[TODO]",
-    "projectsBody": "[TODO]"
+    "projectsBody": "студенческий помодоро-таймер\nмногопользовательский сайт для рисования"
   },
   "plans": {
     "h1": "Планы",
-    "body": "[TODO]"
+    "body": "закончить университет\nвыучить немецкий язык до уровня C2\nвыучить Go\nвыучить Maya"
   },
   "contact": {
     "h1": "Контакты",
     "intro": "Проще всего связаться со мной по электронной почте.",
     "emailLabel": "Почта",
-    "emailValue": "[TODO]",
+    "emailValue": "v_demchenko@kbtu.kz",
+    "emailHref": "mailto:v_demchenko@kbtu.kz",
     "githubLabel": "GitHub",
-    "githubValue": "[TODO]",
+    "githubValue": "idkwhattotypehere",
+    "githubHref": "https://github.com/idkwhattotypehere",
     "noForm": "Здесь нет формы и ничего не отправляется никуда: напишите мне сами на почту выше.",
     "privacyBodyTitle": "Заявление о приватности"
   },
@@ -130,9 +132,9 @@
     "educationOutput": "КБТУ, Алматы — «Программное обеспечение и компьютерные системы». Школа: гимназия, Усть-Каменогорск.",
     "interestsOutput": "Рисование, тексты, программирование, чтение, языки.",
     "activitiesOutput": "Рисовальный клуб «Shade» (участница); наставническая программа КБТУ (советник).",
-    "projectsOutput": "[TODO]",
-    "plansOutput": "[TODO]",
-    "contactOutput": "Почта: [TODO] — GitHub: [TODO]",
+    "projectsOutput": "студенческий помодоро-таймер\nмногопользовательский сайт для рисования",
+    "plansOutput": "закончить университет\nвыучить немецкий язык до уровня C2\nвыучить Go\nвыучить Maya",
+    "contactOutput": "Почта: v_demchenko@kbtu.kz — GitHub: idkwhattotypehere",
     "langUsage": "Использование: lang kk | lang ru | lang en",
     "langChanged": "Язык изменён.",
     "cleared": ""
