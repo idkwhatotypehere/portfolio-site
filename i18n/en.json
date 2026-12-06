@@ -95,11 +95,19 @@
   "projects": {
     "h1": "Projects",
     "subjectsBody": "[TODO]",
-    "projectsBody": "a student oriented pomodoro timer\na multiplayer drawing site"
+    "projectsBody": [
+      "a student oriented pomodoro timer",
+      "a multiplayer drawing site"
+    ]
   },
   "plans": {
     "h1": "Plans",
-    "body": "to finish university\nlearn german language for C2 level\nlearn golang\nlearn maya"
+    "body": [
+      "to finish university",
+      "learn german language for C2 level",
+      "learn golang",
+      "learn maya"
+    ]
   },
   "contact": {
     "h1": "Contact",
@@ -132,8 +140,8 @@
     "educationOutput": "KBTU, Almaty — Software and Computer Systems. School: gymnasium, Ust-Kamenogorsk.",
     "interestsOutput": "Drawing, writing, programming, reading, languages.",
     "activitiesOutput": "Drawing club \"Shade\" (member); KBTU mentorship program (advisor).",
-    "projectsOutput": "a student oriented pomodoro timer\na multiplayer drawing site",
-    "plansOutput": "to finish university\nlearn german language for C2 level\nlearn golang\nlearn maya",
+    "projectsOutput": "- a student oriented pomodoro timer\n- a multiplayer drawing site",
+    "plansOutput": "- to finish university\n- learn german language for C2 level\n- learn golang\n- learn maya",
     "contactOutput": "Email: v_demchenko@kbtu.kz — GitHub: idkwhattotypehere",
     "langUsage": "Usage: lang kk | lang ru | lang en",
     "langChanged": "Language changed.",

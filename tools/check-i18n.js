@@ -26,7 +26,7 @@ function load(lang) {
 function flat(obj, prefix = "", out = {}) {
   for (const [key, value] of Object.entries(obj)) {
     const full = prefix ? `${prefix}.${key}` : key;
-    if (value !== null && typeof value === "object") flat(value, full, out);
+    if (value !== null && typeof value === "object" && !Array.isArray(value)) flat(value, full, out);
     else out[full] = value;
   }
   return out;

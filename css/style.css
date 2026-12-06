@@ -207,6 +207,22 @@ main {
   padding: calc(var(--space) * 0.5) var(--space);
 }
 
+.man-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.man-list li {
+  margin-bottom: calc(var(--space) * 0.5);
+}
+
+.man-list li::before {
+  content: "- ";
+  color: var(--green-dim);
+  white-space: pre;
+}
+
 .more-link, .backlink { margin-top: calc(var(--space) * 2); }
 
 /* ---------- Boot screen ---------- */

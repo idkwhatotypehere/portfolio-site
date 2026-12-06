@@ -34,20 +34,32 @@ export async function loadLang(lang) {
 }
 
 // Look up "a.b.c" in the dictionary; returns undefined when missing.
+// Values may be strings (text nodes) or arrays (list items).
 export function lookup(dict, key) {
   let node = dict;
   for (const part of key.split(".")) {
     if (node == null || typeof node !== "object") return undefined;
     node = node[part];
   }
-  return typeof node === "string" ? node : undefined;
+  return typeof node === "string" || Array.isArray(node) ? node : undefined;
 }
 
 // Apply every data-i18n / data-i18n-attr on the page with the given dict.
 export function applyI18n(dict) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const text = lookup(dict, el.dataset.i18n);
-    if (text !== undefined) el.textContent = text;
+    const value = lookup(dict, el.dataset.i18n);
+    if (value === undefined) return;
+    if (Array.isArray(value)) {
+      el.replaceChildren(
+        ...value.map((item) => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          return li;
+        })
+      );
+    } else {
+      el.textContent = value;
+    }
   });
   document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
     // data-i18n-attr="attrName:i18n.key"
